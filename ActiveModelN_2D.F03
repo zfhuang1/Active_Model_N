@@ -2,6 +2,10 @@
 ! 2D particle density field psi (i.e., rho)
 ! local polarization vector field (Px, Py)
 
+! If using this code, please cite:
+! Z.-F. Huang, M. te Vrugt, J. Mayer Martins, R. Wittkowski, and H. Löwen, "Active pattern formation emergent from single-species nonreciprocity", Newton 3, 100742 (2027) 
+! (https://doi.org/10.1016/j.newton.2026.100742)
+
 ! use a numerical algorithm with exponential propagation procedure, for conserved psi=psi0+dpsi
 !     (exact solution for linear terms in Fourier space and approximation for nonlinearities, with initial transient time)
 ! pseudospectral method (using FFTW3)
